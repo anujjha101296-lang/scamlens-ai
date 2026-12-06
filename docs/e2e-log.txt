@@ -1,0 +1,21 @@
+PASS  desktop: homepage title
+PASS  desktop: no horizontal overflow — overflow=0px
+PASS  desktop: no console errors
+PASS  tablet: homepage title
+PASS  tablet: no horizontal overflow — overflow=0px
+PASS  tablet: no console errors
+PASS  mobile: homepage title
+PASS  mobile: no horizontal overflow — overflow=0px
+PASS  mobile: no console errors
+PASS  keyboard: first Tab reaches skip link — {"text":"Skip to workspace","cls":"skip"}
+PASS  keyboard: Enter on Analyze produces report
+PASS  reduced-motion media query honoured by browser context
+PASS  cloud: Ask disabled until consent
+{"svc":"scamlens","event":"investigate","ok":true,"ms":1,"kept":1,"cand":1,"reviewer":"completed"}
+PASS  cloud: two-stage investigation rendered or graceful error — AI-generated hypothesis (not independently verified)Attempt to obtain a one-time password.Possible benign explanationNon
+PASS  security: HTML in input is not executed
+
+SYNTHETIC corpus metrics (not real-world accuracy): [{"threshold":25,"tp":22,"fp":0,"tn":10,"fn":1,"precision":1,"recall":0.957,"f1":0.978},{"threshold":55,"tp":7,"fp":0,"tn":10,"fn":16,"precision":1,"recall":0.304,"f1":0.467}]
+  miss@25: invest-1 scam 22
+
+15/15 browser checks passed

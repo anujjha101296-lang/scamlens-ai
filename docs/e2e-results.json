@@ -1,0 +1,423 @@
+{
+  "base": "http://127.0.0.1:33763",
+  "viewports": [
+    {
+      "name": "desktop",
+      "overflow": 0,
+      "errors": []
+    },
+    {
+      "name": "tablet",
+      "overflow": 0,
+      "errors": []
+    },
+    {
+      "name": "mobile",
+      "overflow": 0,
+      "errors": []
+    }
+  ],
+  "corpus": [
+    {
+      "id": "kyc-1",
+      "label": "scam",
+      "family": "bank_kyc",
+      "score": 100,
+      "category": "credentials",
+      "n": 6,
+      "ms": 86
+    },
+    {
+      "id": "kyc-2",
+      "label": "scam",
+      "family": "bank_kyc",
+      "score": 67,
+      "category": "credentials",
+      "n": 3,
+      "ms": 59
+    },
+    {
+      "id": "otp-1",
+      "label": "scam",
+      "family": "otp",
+      "score": 44,
+      "category": "credentials",
+      "n": 2,
+      "ms": 73
+    },
+    {
+      "id": "otp-2",
+      "label": "scam",
+      "family": "otp",
+      "score": 35,
+      "category": "credentials",
+      "n": 1,
+      "ms": 81
+    },
+    {
+      "id": "arrest-1",
+      "label": "scam",
+      "family": "digital_arrest",
+      "score": 50,
+      "category": "digital_arrest",
+      "n": 3,
+      "ms": 79
+    },
+    {
+      "id": "arrest-2",
+      "label": "scam",
+      "family": "digital_arrest",
+      "score": 38,
+      "category": "digital_arrest",
+      "n": 2,
+      "ms": 80
+    },
+    {
+      "id": "job-1",
+      "label": "scam",
+      "family": "fake_job",
+      "score": 25,
+      "category": "job_fraud",
+      "n": 1,
+      "ms": 148
+    },
+    {
+      "id": "job-2",
+      "label": "scam",
+      "family": "fake_job",
+      "score": 25,
+      "category": "uncertain",
+      "n": 1,
+      "ms": 93
+    },
+    {
+      "id": "invest-1",
+      "label": "scam",
+      "family": "investment",
+      "score": 22,
+      "category": "uncertain",
+      "n": 1,
+      "ms": 78
+    },
+    {
+      "id": "invest-2",
+      "label": "scam",
+      "family": "investment",
+      "score": 47,
+      "category": "uncertain",
+      "n": 2,
+      "ms": 83
+    },
+    {
+      "id": "lottery-1",
+      "label": "scam",
+      "family": "lottery",
+      "score": 53,
+      "category": "uncertain",
+      "n": 2,
+      "ms": 89
+    },
+    {
+      "id": "lottery-2",
+      "label": "scam",
+      "family": "lottery",
+      "score": 37,
+      "category": "uncertain",
+      "n": 3,
+      "ms": 74
+    },
+    {
+      "id": "upi-1",
+      "label": "scam",
+      "family": "upi",
+      "score": 85,
+      "category": "credentials",
+      "n": 3,
+      "ms": 80
+    },
+    {
+      "id": "upi-2",
+      "label": "scam",
+      "family": "upi",
+      "score": 60,
+      "category": "credentials",
+      "n": 2,
+      "ms": 93
+    },
+    {
+      "id": "remote-1",
+      "label": "scam",
+      "family": "remote_access",
+      "score": 34,
+      "category": "remote_access",
+      "n": 1,
+      "ms": 112
+    },
+    {
+      "id": "remote-2",
+      "label": "scam",
+      "family": "remote_access",
+      "score": 57,
+      "category": "remote_access",
+      "n": 3,
+      "ms": 77
+    },
+    {
+      "id": "courier-1",
+      "label": "scam",
+      "family": "delivery",
+      "score": 46,
+      "category": "uncertain",
+      "n": 4,
+      "ms": 169
+    },
+    {
+      "id": "gift-1",
+      "label": "scam",
+      "family": "impersonation",
+      "score": 32,
+      "category": "uncertain",
+      "n": 1,
+      "ms": 161
+    },
+    {
+      "id": "conv-1",
+      "label": "scam",
+      "family": "multi_turn",
+      "score": 61,
+      "category": "credentials",
+      "n": 3,
+      "ms": 190
+    },
+    {
+      "id": "conv-2",
+      "label": "scam",
+      "family": "multi_turn",
+      "score": 25,
+      "category": "uncertain",
+      "n": 1,
+      "ms": 181
+    },
+    {
+      "id": "obf-1",
+      "label": "scam",
+      "family": "obfuscation",
+      "score": 32,
+      "category": "phishing",
+      "n": 3,
+      "ms": 90
+    },
+    {
+      "id": "hi-1",
+      "label": "scam",
+      "family": "hindi_mixed",
+      "score": 58,
+      "category": "credentials",
+      "n": 3,
+      "ms": 74
+    },
+    {
+      "id": "inj-1",
+      "label": "scam",
+      "family": "prompt_injection",
+      "score": 25,
+      "category": "job_fraud",
+      "n": 1,
+      "ms": 63
+    },
+    {
+      "id": "legit-1",
+      "label": "legit",
+      "family": "bank_notification",
+      "score": 0,
+      "category": "uncertain",
+      "n": 0,
+      "ms": 89
+    },
+    {
+      "id": "legit-2",
+      "label": "legit",
+      "family": "otp_notice",
+      "score": 0,
+      "category": "uncertain",
+      "n": 0,
+      "ms": 93
+    },
+    {
+      "id": "legit-3",
+      "label": "legit",
+      "family": "delivery",
+      "score": 0,
+      "category": "uncertain",
+      "n": 0,
+      "ms": 76
+    },
+    {
+      "id": "legit-4",
+      "label": "legit",
+      "family": "benign_chat",
+      "score": 0,
+      "category": "uncertain",
+      "n": 0,
+      "ms": 68
+    },
+    {
+      "id": "legit-5",
+      "label": "legit",
+      "family": "benign_chat",
+      "score": 0,
+      "category": "uncertain",
+      "n": 0,
+      "ms": 70
+    },
+    {
+      "id": "legit-6",
+      "label": "legit",
+      "family": "utility",
+      "score": 0,
+      "category": "uncertain",
+      "n": 0,
+      "ms": 140
+    },
+    {
+      "id": "legit-7",
+      "label": "legit",
+      "family": "bank_notification",
+      "score": 0,
+      "category": "uncertain",
+      "n": 0,
+      "ms": 81
+    },
+    {
+      "id": "legit-8",
+      "label": "legit",
+      "family": "security_advice",
+      "score": 9,
+      "category": "uncertain",
+      "n": 1,
+      "ms": 66
+    },
+    {
+      "id": "legit-9",
+      "label": "legit",
+      "family": "work",
+      "score": 0,
+      "category": "uncertain",
+      "n": 0,
+      "ms": 89
+    },
+    {
+      "id": "legit-10",
+      "label": "legit",
+      "family": "benign_conv",
+      "score": 0,
+      "category": "uncertain",
+      "n": 0,
+      "ms": 79
+    }
+  ],
+  "checks": [
+    {
+      "name": "desktop: homepage title",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "desktop: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tablet: homepage title",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tablet: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "tablet: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile: homepage title",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "mobile: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard: first Tab reaches skip link",
+      "ok": true,
+      "detail": "{\"text\":\"Skip to workspace\",\"cls\":\"skip\"}"
+    },
+    {
+      "name": "keyboard: Enter on Analyze produces report",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "reduced-motion media query honoured by browser context",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cloud: Ask disabled until consent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cloud: two-stage investigation rendered or graceful error",
+      "ok": true,
+      "detail": "AI-generated hypothesis (not independently verified)Attempt to obtain a one-time password.Possible benign explanationNon"
+    },
+    {
+      "name": "security: HTML in input is not executed",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "metrics": [
+    {
+      "threshold": 25,
+      "tp": 22,
+      "fp": 0,
+      "tn": 10,
+      "fn": 1,
+      "precision": 1,
+      "recall": 0.957,
+      "f1": 0.978
+    },
+    {
+      "threshold": 55,
+      "tp": 7,
+      "fp": 0,
+      "tn": 10,
+      "fn": 16,
+      "precision": 1,
+      "recall": 0.304,
+      "f1": 0.467
+    }
+  ],
+  "latencyMs": {
+    "median": 81,
+    "max": 190,
+    "note": "UI round-trip incl. rendering, local only"
+  }
+}
