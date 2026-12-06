@@ -1,5 +1,5 @@
 {
-  "base": "http://127.0.0.1:33763",
+  "base": "http://127.0.0.1:41933",
   "viewports": [
     {
       "name": "desktop",
@@ -25,7 +25,7 @@
       "score": 100,
       "category": "credentials",
       "n": 6,
-      "ms": 86
+      "ms": 128
     },
     {
       "id": "kyc-2",
@@ -34,7 +34,7 @@
       "score": 67,
       "category": "credentials",
       "n": 3,
-      "ms": 59
+      "ms": 106
     },
     {
       "id": "otp-1",
@@ -43,7 +43,7 @@
       "score": 44,
       "category": "credentials",
       "n": 2,
-      "ms": 73
+      "ms": 89
     },
     {
       "id": "otp-2",
@@ -52,7 +52,7 @@
       "score": 35,
       "category": "credentials",
       "n": 1,
-      "ms": 81
+      "ms": 67
     },
     {
       "id": "arrest-1",
@@ -61,7 +61,7 @@
       "score": 50,
       "category": "digital_arrest",
       "n": 3,
-      "ms": 79
+      "ms": 93
     },
     {
       "id": "arrest-2",
@@ -70,7 +70,7 @@
       "score": 38,
       "category": "digital_arrest",
       "n": 2,
-      "ms": 80
+      "ms": 101
     },
     {
       "id": "job-1",
@@ -79,7 +79,7 @@
       "score": 25,
       "category": "job_fraud",
       "n": 1,
-      "ms": 148
+      "ms": 117
     },
     {
       "id": "job-2",
@@ -88,7 +88,7 @@
       "score": 25,
       "category": "uncertain",
       "n": 1,
-      "ms": 93
+      "ms": 57
     },
     {
       "id": "invest-1",
@@ -97,7 +97,7 @@
       "score": 22,
       "category": "uncertain",
       "n": 1,
-      "ms": 78
+      "ms": 66
     },
     {
       "id": "invest-2",
@@ -106,7 +106,7 @@
       "score": 47,
       "category": "uncertain",
       "n": 2,
-      "ms": 83
+      "ms": 72
     },
     {
       "id": "lottery-1",
@@ -115,7 +115,7 @@
       "score": 53,
       "category": "uncertain",
       "n": 2,
-      "ms": 89
+      "ms": 70
     },
     {
       "id": "lottery-2",
@@ -133,7 +133,7 @@
       "score": 85,
       "category": "credentials",
       "n": 3,
-      "ms": 80
+      "ms": 110
     },
     {
       "id": "upi-2",
@@ -142,7 +142,7 @@
       "score": 60,
       "category": "credentials",
       "n": 2,
-      "ms": 93
+      "ms": 92
     },
     {
       "id": "remote-1",
@@ -151,7 +151,7 @@
       "score": 34,
       "category": "remote_access",
       "n": 1,
-      "ms": 112
+      "ms": 59
     },
     {
       "id": "remote-2",
@@ -160,7 +160,7 @@
       "score": 57,
       "category": "remote_access",
       "n": 3,
-      "ms": 77
+      "ms": 62
     },
     {
       "id": "courier-1",
@@ -169,7 +169,7 @@
       "score": 46,
       "category": "uncertain",
       "n": 4,
-      "ms": 169
+      "ms": 75
     },
     {
       "id": "gift-1",
@@ -178,7 +178,7 @@
       "score": 32,
       "category": "uncertain",
       "n": 1,
-      "ms": 161
+      "ms": 65
     },
     {
       "id": "conv-1",
@@ -187,7 +187,7 @@
       "score": 61,
       "category": "credentials",
       "n": 3,
-      "ms": 190
+      "ms": 105
     },
     {
       "id": "conv-2",
@@ -196,7 +196,7 @@
       "score": 25,
       "category": "uncertain",
       "n": 1,
-      "ms": 181
+      "ms": 80
     },
     {
       "id": "obf-1",
@@ -205,7 +205,7 @@
       "score": 32,
       "category": "phishing",
       "n": 3,
-      "ms": 90
+      "ms": 53
     },
     {
       "id": "hi-1",
@@ -214,7 +214,7 @@
       "score": 58,
       "category": "credentials",
       "n": 3,
-      "ms": 74
+      "ms": 68
     },
     {
       "id": "inj-1",
@@ -223,7 +223,7 @@
       "score": 25,
       "category": "job_fraud",
       "n": 1,
-      "ms": 63
+      "ms": 67
     },
     {
       "id": "legit-1",
@@ -232,7 +232,7 @@
       "score": 0,
       "category": "uncertain",
       "n": 0,
-      "ms": 89
+      "ms": 52
     },
     {
       "id": "legit-2",
@@ -241,7 +241,7 @@
       "score": 0,
       "category": "uncertain",
       "n": 0,
-      "ms": 93
+      "ms": 61
     },
     {
       "id": "legit-3",
@@ -250,7 +250,7 @@
       "score": 0,
       "category": "uncertain",
       "n": 0,
-      "ms": 76
+      "ms": 66
     },
     {
       "id": "legit-4",
@@ -259,7 +259,7 @@
       "score": 0,
       "category": "uncertain",
       "n": 0,
-      "ms": 68
+      "ms": 50
     },
     {
       "id": "legit-5",
@@ -268,7 +268,7 @@
       "score": 0,
       "category": "uncertain",
       "n": 0,
-      "ms": 70
+      "ms": 72
     },
     {
       "id": "legit-6",
@@ -277,7 +277,7 @@
       "score": 0,
       "category": "uncertain",
       "n": 0,
-      "ms": 140
+      "ms": 62
     },
     {
       "id": "legit-7",
@@ -286,7 +286,7 @@
       "score": 0,
       "category": "uncertain",
       "n": 0,
-      "ms": 81
+      "ms": 75
     },
     {
       "id": "legit-8",
@@ -295,7 +295,7 @@
       "score": 9,
       "category": "uncertain",
       "n": 1,
-      "ms": 66
+      "ms": 55
     },
     {
       "id": "legit-9",
@@ -304,7 +304,7 @@
       "score": 0,
       "category": "uncertain",
       "n": 0,
-      "ms": 89
+      "ms": 60
     },
     {
       "id": "legit-10",
@@ -313,7 +313,7 @@
       "score": 0,
       "category": "uncertain",
       "n": 0,
-      "ms": 79
+      "ms": 88
     }
   ],
   "checks": [
@@ -385,7 +385,7 @@
     {
       "name": "cloud: two-stage investigation rendered or graceful error",
       "ok": true,
-      "detail": "AI-generated hypothesis (not independently verified)Attempt to obtain a one-time password.Possible benign explanationNon"
+      "detail": "AI-generated hypothesis (not independently verified)Category: otp fraud · AI risk band: high (qualitative, not a probabi"
     },
     {
       "name": "security: HTML in input is not executed",
@@ -416,8 +416,8 @@
     }
   ],
   "latencyMs": {
-    "median": 81,
-    "max": 190,
+    "median": 70,
+    "max": 128,
     "note": "UI round-trip incl. rendering, local only"
   }
 }

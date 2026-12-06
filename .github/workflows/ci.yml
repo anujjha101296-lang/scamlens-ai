@@ -1,0 +1,28 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Unit tests (API, validator, security controls)
+        run: npm test
+      - run: npx playwright install --with-deps chromium
+      - name: Browser E2E (3 viewports, keyboard, reduced motion, XSS probe, corpus regression)
+        run: npm run test:e2e
+      - name: Accessibility (axe-core WCAG 2.1 AA)
+        run: npm run test:a11y
+      - name: Secret scan
+        run: |
+          ! grep -rnE "AIza[0-9A-Za-z_-]{30,}|ghp_[0-9A-Za-z]{30,}" --exclude-dir=node_modules --exclude-dir=.git .

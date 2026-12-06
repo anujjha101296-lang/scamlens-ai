@@ -17,6 +17,18 @@ ScamLens helps people check suspicious **messages, links, multi-turn chats, UPI/
 | Resists prompt injection inside scam text | ✗ | ✓ Content is fenced as untrusted data, injection attempts are flagged as a manipulation signal |
 | Consent and redaction before cloud use | ✗ | ✓ Editable, redacted preview plus an explicit consent checkbox for each request |
 
+## Screenshots
+| Desktop report | Mobile report | Two-stage AI panel |
+|---|---|---|
+| ![desktop](docs/screenshots/desktop-report.png) | ![mobile](docs/screenshots/mobile-report.png) | ![cloud](docs/screenshots/cloud-investigation.png) |
+
+_The AI panel screenshot uses a mocked provider in CI._
+
+## Google AI usage
+- **Gemini 2.5 Flash** (Google AI Studio / Generative Language API) with JSON-schema structured output for the Investigator and Evidence Reviewer.
+- **Gemini multimodal** screenshot transcription, with observations kept separate from transcribed text.
+- Configured via `GEMINI_API_KEY` (server-side only) and `GEMINI_MODEL`.
+
 ## Features
 - **Local intelligence (no network):** weighted, explainable rules for credential/OTP solicitation, urgency, threats/“digital arrest”, impersonation, upfront fees, remote-access apps, gift cards, UPI collect/PIN misuse, look-alike URLs, plus Hindi and Hinglish patterns. Negation-aware ("never share your OTP" is not flagged).
 - **Conversation analysis:** only `Sender:` turns are scored, and a manipulation timeline shows the escalation turn by turn.
@@ -44,11 +56,13 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/PROMPTS.md](docs/PROMPTS
 
 ## Run locally
 ```bash
-node --version            # >= 20, no npm dependencies required for the app
+node --version            # >= 20; the app itself has zero runtime dependencies
+npm ci                    # dev-only: Playwright + axe-core for tests
 cp .env.example .env      # optional: add GEMINI_API_KEY for cloud AI
 GEMINI_API_KEY=... npm run dev    # http://localhost:4173
 npm test                  # API/validator unit tests (node:test)
 npm run test:e2e          # Playwright: 3 viewports, keyboard, reduced motion, XSS probe, corpus regression
+npm run test:a11y         # axe-core WCAG 2.1 AA audit
 ```
 Without `GEMINI_API_KEY` the app is fully usable in local mode, and the cloud panel says so.
 
@@ -56,7 +70,7 @@ Without `GEMINI_API_KEY` the app is fully usable in local mode, and the cloud pa
 Static `public/` plus `api/explain.js` (Node 20+). Set `GEMINI_API_KEY` (and optionally `GEMINI_MODEL`) as a **server-side** environment variable. Security headers (CSP, frame-ancestors, nosniff, HSTS) are set in `vercel.json`.
 
 ## Verified results (6 Dec 2026)
-- 23/23 API & validator unit tests · 15/15 browser checks (3 viewports, keyboard, reduced motion, XSS probe).
+- 23/23 API & validator unit tests · 15/15 browser checks (3 viewports, keyboard, reduced motion, XSS probe) · **0 axe-core WCAG 2.1 AA violations** (home + report, desktop + mobile). All run in GitHub Actions CI on every push.
 - Synthetic regression corpus (author-written, **not** real-world accuracy): local layer precision 1.00 / recall 0.96 at the "verify" threshold. See EVALUATION.md for caveats.
 
 ## Honest limitations

@@ -13,10 +13,11 @@ Positive = scam. Score is a heuristic 0–100 (capped sum of rule weights), not 
 Before the rule update on 6 Dec (same corpus): ≥25 → precision 1.000, recall 0.826, F1 0.905.
 Remaining miss at ≥25: `invest-1` (score 22, just below the threshold).
 Interpretation: the local layer is conservative. It rarely alarms on legitimate traffic but under-rates severity, which is why the optional AI investigation exists.
-Latency: local analysis plus rendering is about 10–60 ms per case in headless Chromium (`docs/e2e-results.json`).
+Latency: local analysis plus UI round-trip measured median 81 ms, max 190 ms per case in headless Chromium (`docs/e2e-results.json`).
 
 ## Automated tests
 - `npm test`: **23** API/validator unit tests (node:test). They cover hallucinated-quote rejection, closed enums, unsafe-advice filtering, reviewer keep semantics, abstention, fail-closed reviewer outage, injection neutralisation and flagging, image magic-byte checks, consent, origin, content-type, size limits, rate limiting, provider 429/timeout/malformed output, and that no content appears in errors.
+- `npm run test:a11y`: axe-core WCAG 2.1 AA + best practice on home and report views at 1280px and 390px — **0 violations** (one colour-contrast issue found and fixed on 6 Dec).
 - `npm run test:e2e`: **15** browser checks across desktop 1440×900, tablet 834×1112 and mobile 390×844: title, no horizontal overflow, no console errors, skip-link keyboard access, keyboard-only analysis, reduced-motion context, consent gating of cloud AI, a mocked two-stage cloud flow, and an XSS probe. It also runs the corpus regression above.
 
 ## Generative AI evaluation
